@@ -1,11 +1,324 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>すみだ水族館｜営業時間・アクセス</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-  <h1></h1>
+    <header>
+        <!-- グローバルナビ -->
+        <nav class="global-nav">
+            <ul>
+                <li class="global-nav-logo">
+                    <a href="https://www.sumida-aquarium.com/"><img src="画像ファイルの場所" alt="すみだ水族館"></a>
+                </li>
+                <li>
+                    <button type="button" class="dropdown-button">すみだ水族館について</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/access/">営業時間・アクセス</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/price/">ご利用料金・年間パスポート</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/floor/">フロア案内</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/animals/">すみだ水族館のいきものたち</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/support/">ご利用サポート</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/ticket/">チケット購入</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/group/">団体のお客さま</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/corporate/">法人のお客さま</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button type="button" class="dropdown-button">わたしたちの想い</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="https://www.sumida-aquarium.com/initiative/">わたしたちの想い</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/initiative/aqtion/">AQTION!</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/initiative/research/">調査・研究</a></li>
+                    </ul>
+                </li>
+                <li><a href="https://www.sumida-aquarium.com/event/">イベント・体験</a></li>
+                <li><button type="button" class="dropdown-button">ツアーガイド</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="https://www.sumida-aquarium.com/guide/">おすすめツアーガイド</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/kids/">子どもと一緒に楽しむ</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/couples/">大切な人とのデートに</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/solo/">ひとりでゆったり楽しむ</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/night/">きらめく夜のすみだ</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/tourist/">情緒をあじわう旅</a></li>
+                    </ul>
+                </li>
+                <li><a href="https://www.sumida-aquarium.com/cafe-shop/">カフェ・ショップ</a></li>
+                <li><a href="https://www.sumida-aquarium.com/faq/">よくあるご質問</a></li>
+                <li><button type="button" class="dropdown-button">language</button>
+                    <ul class="dropdown-menu">
+                        <li>日本語</li>
+                        <li>English</li>
+                        <li>简体中文</li>
+                        <li>繁體中文</li>
+                        <li>한국어</li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <!-- オーバーレイメニューボタン -->
+        <button type="button" class="menu-toggle-button" aria-controls="overlay-menu" aria-expanded="false"
+            aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+        </button>
+        <!-- オーバーレイメニュー -->
+        <div class="overlay-menu" id="overlay-menu" hidden>
+            <nav aria-label="メニュー">
+                <ul>
+                    <li><a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a>
+                        <ul>
+                            <li><a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/access/">営業時間・アクセス</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/price/">ご利用料金・年間パスポート</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/floor/">フロア案内</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/animals/">すみだ水族館のいきものたち</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/support/">ご利用サポート</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/ticket/">チケット購入</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/group/">団体のお客さま</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/about/corporate/">法人のお客さま</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="https://www.sumida-aquarium.com/initiative/">わたしたちの想い</a>
+                        <ul>
+                            <li><a href="https://www.sumida-aquarium.com/initiative/aqtion/">AQTION!</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/initiative/research/">調査・研究</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="https://www.sumida-aquarium.com/event/">イベント・体験</a></li>
+                    <li><a href="https://www.sumida-aquarium.com/column/">コラム</a></li>
+                    <li><a href="https://www.sumida-aquarium.com/news/">ニュース</a></li>
+                    <li><a href="https://www.sumida-aquarium.com/release/year/2026/">プレスリリース</a></li>
+                    <li><a href="https://www.sumida-aquarium.com/guide/">おすすめツアーガイド</a>
+                        <ul>
+                            <li><a href="https://www.sumida-aquarium.com/guide/kids/">子どもと一緒に楽しむ</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/couples/">大切な人とのデートに</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/solo/">ひとりでゆったり楽しむ</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/night/">きらめく夜のすみだ</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/tourist/">情緒をあじわう旅</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="https://www.sumida-aquarium.com/cafe-shop/">カフェ・ショップガイド</a></li>
+                    <li><a href="https://www.sumida-aquarium.com/faq/">よくあるご質問</a></li>
+                    <li><button type="button" class="online-shop-button"><img src="画像ファイルの場所"
+                                alt="すみだ水族館オンラインショップ"></button>
+                        <div class="modal online-shop-modal">
+                            <h3>外部サイト移動へのご注意</h3>
+                            <p>これより先は外部のサイトに移動いたします。<br>
+                                移動してもよろしいでしょうか。</p>
+                            <a href="https://items-store.jp/s/ectp87/?ima=5517#/0">はい</a>
+                            <button type="button">いいえ</button>
+                            <button type="button" aria-label="閉じる">×</button>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <!-- 前売りチケット案内 -->
+        <div class="ticket-banner">
+            <img src="画像ファイルの場所" alt="ペンギン">
+            <span>並ばず買える</span>
+            <button type="button" class="ticket-open-button">前売りチケットを購入</button>
+            <div class="modal ticket-modal">
+                <h3>外部サイト移動へのご注意</h3>
+                <p>これより先は外部のサイトに移動いたします。<br>
+                    移動してもよろしいでしょうか。</p>
+                <a
+                    href="https://webket.jp/pc/ticket/index?fc=00294&ac=8001&_gl=1*1hotj2r*_ga*MTQ4ODc4ODkyMi4xNzkzMTc3MjIw*_ga_VZPSYP4YMK*czE3OTg0NDUzNDQkbzI5JGcxJHQxNzk4NDQ4Mjc0JGo1OSRsMCRoMA..">はい</a>
+                <button type="button">いいえ</button>
+                <button type="button" aria-label="閉じる">×</button>
+            </div>
+        </div>
+        <!-- 営業時間・アクセスへのナビ -->
+        <img src="images/img-common-logo_CISG1UYO.svg" alt="すみだ水族館">
+        <nav>
+            <a href="#hours">営業時間</a>
+            <a href="#access">アクセス</a>
+        </nav>
+    </header>
+    <main>
+        <h1>営業時間・アクセス</h1>
+        <section id="hours">
+            <h2>営業時間</h2>
+            <div class="calendar">
+                <h3>Calendar</h3>
+                <p>カレンダーをクリックすると、その日のプログラムをご覧いただけます。</p>
+                <button type="button">前の月へ</button>
+                <button type="button">次の月へ</button>
+                <ul>
+                    <li>ご入場、チケットおよび年間パスポートの購入・手続きの受付は閉館の1時間前までです。</li>
+                    <li>気象状況等により営業時間を変更する場合があります。</li>
+                </ul>
+            </div>
+            <div class="holiday">
+                <h3>休館日</h3>
+                <p>なし（年中無休）</p>
+                <ul>
+                    <li>水族館のメンテナンスやイベント等により、ご入場ができない場合があります。</li>
+                </ul>
+            </div>
+            <div class="annual-calendar">
+                <a
+                    href="https://files.microcms-assets.io/assets/218fe239b5e04e63b5e1c6e743e86224/5facc90b719a49fd952032767b2c14c8/261017%EF%BC%9Acalender%20202712.pdf">年間カレンダー</a>
+            </div>
+        </section>
+        <section id="access">
+            <h2>アクセス</h2>
+            <div class="access-map">
+                <h3>Access map</h3>
+                <p>〒131-0045</p>
+                <p>東京都墨田区押上一丁目1番2号 東京スカイツリータウン・ソラマチ5F・6F</p>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6479.324354803015!2d139.809586!3d35.70993!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ed6ddcaa63b%3A0x52f9e68583464160!2z44GZ44G_44Gg5rC05peP6aSo!5e0!3m2!1sja!2sjp!4v1798440463728!5m2!1sja!2sjp"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin" title="すみだ水族館の地図"></iframe>
+            </div>
+            <div class="nearest-stations">
+                <h3>最寄り駅からのアクセス</h3>
+                <ul>
+                    <li>東武スカイツリーライン「とうきょうスカイツリー」駅 すぐ</li>
+                    <li>東武スカイツリーライン・東京メトロ半蔵門線・京成押上線・都営地下鉄浅草線「押上（スカイツリー前）」駅 直通徒歩5分</li>
+                </ul>
+            </div>
+            <div class="major-stations">
+                <h3>主要駅からのアクセス</h3>
+                <h4>とうきょうスカイツリー駅までのアクセス</h4>
+                <ul>
+                    <li>上野駅より「東京メトロ銀座線」「東武スカイツリーライン」で約14分</li>
+                </ul>
+                <h4>押上（スカイツリー前）駅までのアクセス</h4>
+                <ul>
+                    <li>東京駅より「JR総武線快速」「東京メトロ半蔵門線」で約16分</li>
+                    <li>品川駅より「京急線・都営浅草線」で約25分</li>
+                    <li>羽田空港より「京急線・都営浅草線」で約42分</li>
+                    <li>成田空港より「京成成田スカイアクセス線」で約59分</li>
+                </ul>
+            </div>
+            <div class="parking">
+                <h3>駐車場について</h3>
+                <p>すみだ水族館の近隣駐車場は、いずれもすみだ水族館専用および提携駐車場ではございません。<br>また、東京スカイツリータウン®駐車場の割引サービス等はございません。あらかじめご了承ください。</p>
+                <ul>
+                    <li>羽田空港、上野駅、東京ディズニーリゾート®などから東京スカイツリータウンまでを往復する「スカイツリーシャトル®」もご活用ください。詳しくは<a
+                            href="https://www.tobu-bus.com/pc/skytree_shuttle/">東武バスOn-line</a>をご確認ください。</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <nav class="footer-nav">
+            <ul class="footer-nav-list">
+                <li class="footer-nav-item"><a href="https://www.sumida-aquarium.com/about/"><img
+                            src="images/img-bg-about_BmUAdqKJ_jvtxv.webp" alt="すみだ水族館について">すみだ水族館について</a></li>
+                <li class="footer-nav-item"><a href="https://www.sumida-aquarium.com/initiative/"><img
+                            src="images/img-bg-initiative_3liuPTXm_2wYhdp.webp" alt="わたしたちの想い">わたしたちの想い</a></li>
+                <li class="footer-nav-item"><a href="https://www.sumida-aquarium.com/about/floor/"><img
+                            src="images/img-bg-floor_BqQf3h8U_4mUm3.webp" alt="FLOOR MAP">FLOOR MAP</a></li>
+                <li class="footer-nav-item"><a href="https://www.sumida-aquarium.com/about/ticket/"><img
+                            src="images/img-bg-ticket_BeqOuZVE_PgcXc.webp" alt="前売りチケット"><span
+                            class="ticket-label">事前に予約！</span>
+                        <span class="ticket-description">並ばずに購入できる</span>前売りチケット</a></li>
+                <li class="footer-nav-item"><a href="https://www.sumida-aquarium.com/about/price/"><img
+                            src="images/img-bg-price_DKf7BuYr_Z1glIxn.webp" alt="年間パスポート"><span
+                            class="passport-label">特典いろいろ</span>
+                        <span class="passport-description">いつもの日常を<br>ほっこりレベルアップ</span>
+                        年間パスポート</a></li>
+                <li class="footer-nav-item"><a href="https://www.sumida-aquarium.com/about/access/"><img
+                            src="images/img-bg-access_D7QjQ-zP_nL3U4.webp" alt="営業時間・アクセス">営業時間・アクセス</a></li>
+            </ul>
+        </nav>
+        <ul class="footer-logo-list">
+            <li><button type="button" class="online-shop-button"><img src="画像ファイルの場所" alt="すみだ水族館オンラインショップ"></button>
+                <div class="modal online-shop-modal">
+                    <h3>外部サイト移動へのご注意</h3>
+                    <p>これより先は外部のサイトに移動いたします。<br>
+                        移動してもよろしいでしょうか。</p>
+                    <a href="https://items-store.jp/s/ectp87/?ima=5517#/0">はい</a>
+                    <button type="button">いいえ</button>
+                    <button type="button" aria-label="閉じる">×</button>
+                </div>
+            </li>
+            <li><a href="https://www.tokyo-solamachi.jp/"><img src="画像ファイルの場所" alt="tokyo-solamachi"></a></li>
+            <li><a href="https://www.kyoto-aquarium.com/"><img src="" alt="kyoto-aquarium"></a></li>
+            <li><a href="https://www.tobuzoo.com/"><img src="" alt="tobuzoo"></a></li>
+        </ul>
+        <div class="footer-info">
+            <p>〒131-0045<br>東京都墨田区押上一丁目1番2号 東京スカイツリータウン・ソラマチ5F・6F<br>
+                TEL：03-5619-1821（11:00～18:00）</p>
+        </div>
+        <nav class="footer-sitemap">
+            <ul>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a>
+                    <ul>
+                        <li><a href="https://www.sumida-aquarium.com/about/access/">営業時間・アクセス</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/price/">ご利用料金・年間パスポート</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/floor/">フロア案内</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/animals/">すみだ水族館のいきものたち</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/support/">ご利用サポート</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/ticket/">チケット購入</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/group/">団体のお客さま</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/about/corporate/">法人のお客さま</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/initiative/">わたしたちの想い</a>
+                    <ul>
+                        <li><a href="https://www.sumida-aquarium.com/initiative/aqtion/">AQTION!</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/initiative/research/">調査・研究</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/event/">イベント・体験</a>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/column/">コラム</a>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/news/">ニュース</a>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/release/year/2026/">プレスリリース</a>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/guide/">おすすめツアーガイド</a>
+                    <ul>
+                        <li><a href="https://www.sumida-aquarium.com/guide/kids/">子どもと一緒に楽しむ</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/couples/">大切な人とのデートに</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/solo/">ひとりでゆったり楽しむ</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/night/">きらめく夜のすみだ</a></li>
+                        <li><a href="https://www.sumida-aquarium.com/guide/tourist/">情緒をあじわう旅</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/cafe-shop/">カフェ・ショップガイド</a>
+                </li>
+                <li>
+                    <a href="https://www.sumida-aquarium.com/faq/">よくあるご質問</a>
+                </li>
+            </ul>
+            <ul class="footer-company-list">
+                <li><a href="https://www.orix-aqua.co.jp/">企業情報</a></li>
+                <li><a href="https://www.orix-aqua.co.jp/recruit/">採用情報</a></li>
+            </ul>
+            <ul class="footer-policy-list">
+                <li><a href="https://www.sumida-aquarium.com/animal-handling/">動物取扱業に関する表示</a></li>
+                <li><a href="https://www.sumida-aquarium.com/animal-welfare/">アニマルウェルフェアに関する基本方針</a></li>
+                <li><a href="https://www.sumida-aquarium.com/terms/">利用規約</a></li>
+                <li><a href="https://www.sumida-aquarium.com/policy/">サイトポリシー</a></li>
+                <li><a href="https://www.orix-realestate.co.jp/hotelmanagement/privacypolicy.html">プライバシー・ポリシー</a></li>
+                <li><a href="https://www.sumida-aquarium.com/trade-law/">特定商取引法に基づく表記</a></li>
+                <li><a href="https://www.orix-realestate.co.jp/">運営会社</a></li>
+                <li><a href="https://www.orix-aqua.co.jp/customer-harassment-policy/">カスタマーハラスメントへの対応方針</a></li>
+            </ul>
+        </nav>
+        <p class="copyright">Copyright © SUMIDA AQUARIUM All Rights Reserved</p>
+    </footer>
 </body>
+
 </html>
