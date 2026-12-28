@@ -1,2 +1,2 @@
 # suizokukan
-あかりさん練習よう
+Git practice
