@@ -1,0 +1,184 @@
+/* デザインで使う共通の数値 */
+:root {
+    /* フォント */
+    --font-jp: "Noto Sans JP", sans-serif;
+    --font-en: "Prompt", sans-serif;
+
+    /* 文字の太さ */
+    --font-weight-regular: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /* 見出し */
+    --font-size-heading-l: 38px;
+    --font-size-heading-m: 30px;
+    --font-size-heading-s: 24px;
+
+    /* 本文 */
+    --font-size-body-l: 22px;
+    --font-size-body-m: 17px;
+    --font-size-body-s: 15px;
+    --font-size-body-xs: 14px;
+    --font-size-body-xxs: 12px;
+
+    /* ラベル */
+    --font-size-label-l: 14px;
+    --font-size-label-m: 12px;
+    --font-size-label-s: 10px;
+
+    /* キャプション */
+    --font-size-caption: 11px;
+    --font-weight-caption-regular: 400;
+    --font-weight-caption-bold: 700;
+
+    /* カラー：基本色 */
+    --color-white: #FFFFFF;
+    --color-blue-900: #001E37;
+    --color-blue-800: #0C3366;
+    --color-blue-700: #14488F;
+    --color-blue-600: #307ECC;
+    --color-blue-500: #7794AE;
+    --color-blue-400: #C5D2DF;
+    --color-blue-300: #B5DFFF;
+    --color-blue-200: #E9F4FF;
+    --color-gray-400: #C9C9C9;
+    --color-gray-300: #E6E6E6;
+    --color-white: #FFFFFF;
+
+    /* カラー：用途別 */
+    --color-primary-default: var(--color-blue-900);
+    --color-primary-hover: var(--color-blue-800);
+    --color-text-default: var(--color-white);
+    --color-background-default: var(--color-blue-400);
+    --color-background-secondary: var(--color-blue-300);
+    --color-time-start-early: var(--color-blue-200);
+    --color-time-finish-early: var(--color-yellow);
+    --color-border-default: var(--color-white);
+
+    /* 角丸 */
+    --radius-xl: 27px;
+    --radius-l: 15px;
+    --radius-m: 10px;
+    --radius-s: 8px;
+    --radius-xs: 5px;
+
+    /* 余白 */
+    --spacing-xxl: 42px;
+    --spacing-xl: 30px;
+    --spacing-l: 28px;
+    --spacing-m: 26px;
+    --spacing-s: 20px;
+    --spacing-xs: 18px;
+    --spacing-xxs: 16px;
+
+    /* ページレイアウト */
+    --layout-header-top: 172px;
+    --layout-section-top-l: 80px;
+    --layout-section-top-m: 60px;
+    --layout-section-top-s: 54px;
+    --layout-section-bottom: 122px;
+    --layout-page-side: 50px;
+    --layout-page-top: 10px;
+    --layout-page-bottom: 40px;
+    --layout-detail-l: 10px;
+    --layout-detail-m: 6px;
+    --layout-detail-s: 4px;
+
+    /* 言語切り替えボタンの文字間隔 */
+    --letter-spacing-language: 0.12em;
+}
+
+/* ページ全体の基本設定 */
+body {
+    font-family: var(--font-jp);
+}
+
+/* 英語表記用 */
+.font-en {
+    font-family: var(--font-en);
+}
+
+/* 見出し */
+.text-heading-l {
+    font-size: var(--font-size-heading-l);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-heading-m {
+    font-size: var(--font-size-heading-m);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-heading-s {
+    font-size: var(--font-size-heading-s);
+    font-weight: var(--font-weight-bold);
+}
+
+/* 本文 */
+.text-body-l {
+    font-size: var(--font-size-body-l);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-body-m {
+    font-size: var(--font-size-body-m);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-body-s {
+    font-size: var(--font-size-body-s);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-body-s--regular {
+    font-size: var(--font-size-body-s);
+    font-weight: var(--font-weight-regular);
+}
+
+.text-body-xs {
+    font-size: var(--font-size-body-xs);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-body-xxs {
+    font-size: var(--font-size-body-xxs);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-body-xxs--regular {
+    font-size: var(--font-size-body-xxs);
+    font-weight: var(--font-weight-regular);
+}
+
+/* ラベル */
+.text-label-l {
+    font-size: var(--font-size-label-l);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-label-m {
+    font-size: var(--font-size-label-m);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-label-s {
+    font-size: var(--font-size-label-s);
+    font-weight: var(--font-weight-bold);
+}
+
+.text-label-s--regular {
+    font-size: var(--font-size-label-s);
+    font-weight: var(--font-weight-regular);
+}
+
+/* 言語切り替え用ラベル */
+.text-label-language {
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--letter-spacing-language);
+}
+
+/* キャプション */
+.text-caption {
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-regular);
+}
