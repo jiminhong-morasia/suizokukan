@@ -16,11 +16,12 @@
         <nav class="global-nav" aria-label="グローバルナビゲーション">
             <ul>
                 <li class="global-nav-logo">
-                    <a href="https://www.sumida-aquarium.com/"><img src="画像ファイルの場所" alt="すみだ水族館"></a>
+                    <a href="https://www.sumida-aquarium.com/"><img src="images/logo-global-nav.svg" alt="すみだ水族館"></a>
                 </li>
                 <li>
                     <button type="button" class="dropdown-button" aria-expanded="false" aria-controls="dropdown-about">
-                        すみだ水族館について
+                        <img src="images/icon-nav-about.svg" alt="">
+                        <span>すみだ水族館について</span>
                     </button>
                     <ul class="dropdown-menu" id="dropdown-about" hidden>
                         <li><a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a></li>
@@ -35,16 +36,26 @@
                     </ul>
                 </li>
                 <li>
-                    <button type="button" class="dropdown-button">わたしたちの想い</button>
-                    <ul class="dropdown-menu">
+                    <button type="button" class="dropdown-button" aria-expanded="false"
+                        aria-controls="dropdown-initiative">
+                        <img src="images/icon-nav-initiative.svg" alt="">
+                        <span>わたしたちの想い</span>
+                    </button>
+                    <ul class="dropdown-menu" id="dropdown-initiative" hidden>
                         <li><a href="https://www.sumida-aquarium.com/initiative/">わたしたちの想い</a></li>
                         <li><a href="https://www.sumida-aquarium.com/initiative/aqtion/">AQTION!</a></li>
                         <li><a href="https://www.sumida-aquarium.com/initiative/research/">調査・研究</a></li>
                     </ul>
                 </li>
-                <li><a href="https://www.sumida-aquarium.com/event/">イベント・体験</a></li>
-                <li><button type="button" class="dropdown-button">ツアーガイド</button>
-                    <ul class="dropdown-menu">
+                <li><a href="https://www.sumida-aquarium.com/event/">
+                        <img src="images/icon-nav-event.svg" alt="">
+                        <span>イベント・体験</span>
+                    </a></li>
+                <li><button type="button" class="dropdown-button" aria-expanded="false" aria-controls="dropdown-guide">
+                        <img src="images/icon-nav-guide.svg" alt="">
+                        <span>ツアーガイド</span>
+                    </button>
+                    <ul class="dropdown-menu" id="dropdown-guide" hidden>
                         <li><a href="https://www.sumida-aquarium.com/guide/">おすすめツアーガイド</a></li>
                         <li><a href="https://www.sumida-aquarium.com/guide/kids/">子どもと一緒に楽しむ</a></li>
                         <li><a href="https://www.sumida-aquarium.com/guide/couples/">大切な人とのデートに</a></li>
@@ -53,10 +64,21 @@
                         <li><a href="https://www.sumida-aquarium.com/guide/tourist/">情緒をあじわう旅</a></li>
                     </ul>
                 </li>
-                <li><a href="https://www.sumida-aquarium.com/cafe-shop/">カフェ・ショップ</a></li>
-                <li><a href="https://www.sumida-aquarium.com/faq/">よくあるご質問</a></li>
-                <li><button type="button" class="dropdown-button">language</button>
-                    <ul class="dropdown-menu">
+                <li><a href="https://www.sumida-aquarium.com/cafe-shop/">
+                        <img src="images/icon-nav-shop.svg" alt="">
+                        <span>カフェ・ショップ</span>
+                    </a></li>
+                <li><a href="https://www.sumida-aquarium.com/faq/">
+                        <img src="images/icon-nav-faq.svg" alt="">
+                        <span>よくあるご質問</span>
+                    </a></li>
+                <li>
+                    <button type="button" class="dropdown-button" aria-expanded="false"
+                        aria-controls="dropdown-language">
+                        <img src="images/icon-nav-language.svg" alt="">
+                        <span>language</span>
+                    </button>
+                    <ul class="dropdown-menu" id="dropdown-language" hidden>
                         <li><button type="button">日本語</button></li>
                         <li><button type="button">English</button></li>
                         <li><button type="button">简体中文</button></li>
@@ -78,7 +100,6 @@
                 <ul>
                     <li><a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a>
                         <ul>
-                            <li><a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a></li>
                             <li><a href="https://www.sumida-aquarium.com/about/access/">営業時間・アクセス</a></li>
                             <li><a href="https://www.sumida-aquarium.com/about/price/">ご利用料金・年間パスポート</a></li>
                             <li><a href="https://www.sumida-aquarium.com/about/floor/">フロア案内</a></li>
@@ -110,7 +131,7 @@
                     </li>
                     <li><a href="https://www.sumida-aquarium.com/cafe-shop/">カフェ・ショップガイド</a></li>
                     <li><a href="https://www.sumida-aquarium.com/faq/">よくあるご質問</a></li>
-                    <li><button type="button" class="online-shop-button"><img src="画像ファイルの場所"
+                    <li><button type="button" class="online-shop-button"><img src="images/logo-online-shop.svg"
                                 alt="すみだ水族館オンラインショップ"></button>
                         <div class="modal online-shop-modal" role="dialog" aria-modal="true"
                             aria-labelledby="online-shop-modal-title" hidden>
@@ -129,10 +150,9 @@
         </div>
         <!-- 前売りチケット案内 -->
         <div class="ticket-banner">
-            <img src="画像ファイルの場所" alt="ペンギン">
-            <span>並ばず買える</span>
-            <button type="button" class="ticket-open-button">前売りチケットを購入</button>
-            <div class="modal ticket-modal">
+            <span class="ticket-label">並ばず買える</span>
+            <button type="button" class="ticket-open-button">前売り<br>チケットを<br>購入 ▸</button>
+            <div class="modal ticket-modal" hidden>
                 <h3>外部サイト移動へのご注意</h3>
                 <p>これより先は外部のサイトに移動いたします。<br>
                     移動してもよろしいでしょうか。</p>
@@ -156,6 +176,13 @@
         </div>
 
         <main>
+            <nav class="breadcrumb" aria-label="パンくずリスト">
+                <ol>
+                    <li><a href="https://www.sumida-aquarium.com/">トップページ</a></li>
+                    <li><a href="https://www.sumida-aquarium.com/about/">すみだ水族館について</a></li>
+                    <li aria-current="page">営業時間・アクセス</li>
+                </ol>
+            </nav>
             <h1>営業時間・アクセス</h1>
             <nav class="main-page-nav" aria-label="ページ内ナビゲーション">
                 <a href="#hours">営業時間</a>
@@ -169,27 +196,29 @@
                     <!-- カレンダー本体 -->
                     <div class="calendar-card">
                         <div class="calendar-header">
-                            <button type="button" aria-label="前の月へ">
-                                前の月へ
+                            <button type="button" class="calendar-month-button" aria-label="前の月へ">
+                                <img src="images/calendar-arrow-left.svg" alt="">
+                                <span>前の月へ</span>
                             </button>
 
-                            <h4 class="calendar-month">2027年1月</h4>
+                            <h4 class="calendar-month font-en text-heading-l">2027年1月</h4>
 
-                            <button type="button" aria-label="次の月へ">
-                                次の月へ
+                            <button type="button" class="calendar-month-button" aria-label="次の月へ">
+                                <img src="images/calendar-arrow-right.svg" alt="">
+                                <span>次の月へ</span>
                             </button>
                         </div>
 
                         <table class="calendar-table">
                             <thead>
                                 <tr>
-                                    <th scope="col">日</th>
                                     <th scope="col">月</th>
                                     <th scope="col">火</th>
                                     <th scope="col">水</th>
                                     <th scope="col">木</th>
                                     <th scope="col">金</th>
                                     <th scope="col">土</th>
+                                    <th scope="col">日</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -346,8 +375,9 @@
             </ul>
         </nav>
         <ul class="footer-logo-list">
-            <li><button type="button" class="online-shop-button"><img src="画像ファイルの場所" alt="すみだ水族館オンラインショップ"></button>
-                <div class="modal online-shop-modal">
+            <li><button type="button" class="online-shop-button"><img src="images/logo-online-shop.svg"
+                        alt="すみだ水族館オンラインショップ"></button>
+                <div class="modal online-shop-modal" hidden>
                     <h3>外部サイト移動へのご注意</h3>
                     <p>これより先は外部のサイトに移動いたします。<br>
                         移動してもよろしいでしょうか。</p>
@@ -356,28 +386,31 @@
                     <button type="button" aria-label="閉じる">×</button>
                 </div>
             </li>
-            <li><a href="https://www.tokyo-solamachi.jp/"><img src="画像ファイルの場所" alt="tokyo-solamachi"></a></li>
-            <li><a href="https://www.kyoto-aquarium.com/"><img src="" alt="kyoto-aquarium"></a></li>
-            <li><a href="https://www.tobuzoo.com/"><img src="" alt="tobuzoo"></a></li>
+            <li><a href="https://www.tokyo-solamachi.jp/"><img src="images/logo-tokyo-solamachi.svg"
+                        alt="tokyo-solamachi"></a></li>
+            <li><a href="https://www.kyoto-aquarium.com/"><img src="images/logo-kyoto-aquarium.svg"
+                        alt="kyoto-aquarium"></a></li>
+            <li><a href="https://www.tobuzoo.com/"><img src="images/logo-tobu-zoo.svg" alt="tobuzoo"></a></li>
         </ul>
-        <div class="footer-content">
-            <div class="footer-info">
-                <a href="https://www.sumida-aquarium.com/" class="footer-logo"><img src="画像ファイルの場所" alt="すみだ水族館"></a>
-                <p>〒131-0045<br>東京都墨田区押上一丁目1番2号 東京スカイツリータウン・ソラマチ5F・6F<br>
-                    TEL：03-5619-1821（11:00～18:00）</p>
-                <ul class="footer-sns-list">
-                    <li><a href="#" aria-label="X"><img src="画像ファイルの場所" alt=""></a></li>
-                    <li><a href="#" aria-label="Instagram"><img src="画像ファイルの場所" alt=""></a></li>
-                    <li><a href="#" aria-label="Facebook"><img src="画像ファイルの場所" alt=""></a></li>
-                    <li><a href="#" aria-label="LINE"><img src="画像ファイルの場所" alt=""></a></li>
-                    <li><a href="#" aria-label="YouTube"><img src="画像ファイルの場所" alt=""></a></li>
-                </ul>
-            </div>
+        <div class="footer-panel">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <a href="https://www.sumida-aquarium.com/" class="footer-logo"><img src="images/logo-footer.png"
+                            alt="すみだ水族館"></a>
+                    <p>〒131-0045<br>東京都墨田区押上一丁目1番2号<br>東京スカイツリータウン・ソラマチ5F・6F<br>
+                        TEL：03-5619-1821（11:00～18:00）</p>
+                    <ul class="footer-sns-list">
+                        <li><a href="#" aria-label="X"><img src="images/icon-x.svg" alt=""></a></li>
+                        <li><a href="#" aria-label="Instagram"><img src="images/icon-instagram.svg" alt=""></a></li>
+                        <li><a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt=""></a></li>
+                        <li><a href="#" aria-label="LINE"><img src="images/icon-line.svg" alt=""></a></li>
+                        <li><a href="#" aria-label="YouTube"><img src="images/icon-youtube.svg" alt=""></a></li>
+                    </ul>
+                </div>
 
-            <nav class="footer-sitemap">
-                <div class="footer-sitemap-column">
+                <nav class="footer-sitemap">
                     <div class="footer-sitemap-group">
-                        <a href="https://www.sumida-aquarium.com/about/" class="footer-link-button long">
+                        <a href="https://www.sumida-aquarium.com/about/" class="footer-link-button">
                             <span>すみだ水族館について</span>
                             <span class="footer-link-arrow">›</span>
                         </a>
@@ -394,83 +427,83 @@
                         </ul>
                     </div>
                     <div class="footer-sitemap-group">
-                        <a href="https://www.sumida-aquarium.com/guide/" class="footer-link-button long">
-                            <span>おすすめツアーガイド</span>
-                            <span class="footer-link-arrow">›</span>
-                        </a>
-
-                        <ul class="footer-sitemap-sublist two-column">
-                            <li><a href="https://www.sumida-aquarium.com/guide/kids/">子どもと一緒に楽しむ</a></li>
-                            <li><a href="https://www.sumida-aquarium.com/guide/couples/">大切な人とのデートに</a></li>
-                            <li><a href="https://www.sumida-aquarium.com/guide/solo/">ひとりでゆっくり楽しむ</a></li>
-                            <li><a href="https://www.sumida-aquarium.com/guide/night/">きらめく夜のすみだ</a></li>
-                            <li><a href="https://www.sumida-aquarium.com/guide/tourist/">情緒をあじわう旅</a></li>
-                        </ul>
-                    </div>
-
-                </div>
-                <div class="footer-sitemap-column">
-                    <div class="footer-sitemap-group">
-                        <a href="https://www.sumida-aquarium.com/initiative/" class="footer-link-button short">
+                        <a href="https://www.sumida-aquarium.com/initiative/" class="footer-link-button">
                             <span>わたしたちの想い</span>
                             <span class="footer-link-arrow">›</span>
                         </a>
-
                         <ul class="footer-sitemap-sublist">
                             <li><a href="https://www.sumida-aquarium.com/initiative/aqtion/">AQTION!</a></li>
                             <li><a href="https://www.sumida-aquarium.com/initiative/research/">調査・研究</a></li>
                         </ul>
                     </div>
                     <div class="footer-sitemap-group">
-                        <a href="https://www.sumida-aquarium.com/cafe-shop/" class="footer-link-button short">
-                            <span>カフェ・ショップガイド</span>
-                            <span class="footer-link-arrow">›</span>
-                        </a>
-                    </div>
-                    <div class="footer-sitemap-group">
-                        <a href="https://www.sumida-aquarium.com/faq/" class="footer-link-button short">
-                            <span>よくあるご質問</span>
-                            <span class="footer-link-arrow">›</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="footer-sitemap-column">
-                    <div class="footer-sitemap-group">
-                        <a href="https://www.sumida-aquarium.com/event/" class="footer-link-button short">
+                        <a href="https://www.sumida-aquarium.com/event/" class="footer-link-button">
                             <span>イベント・体験</span>
                             <span class="footer-link-arrow">›</span>
                         </a>
-                        <a href="https://www.sumida-aquarium.com/column/" class="footer-link-button short">
+                        <a href="https://www.sumida-aquarium.com/column/" class="footer-link-button">
                             <span>コラム</span>
                             <span class="footer-link-arrow">›</span>
                         </a>
-                        <a href="https://www.sumida-aquarium.com/news/" class="footer-link-button short">
+                        <a href="https://www.sumida-aquarium.com/news/" class="footer-link-button">
                             <span>ニュース</span>
                             <span class="footer-link-arrow">›</span>
                         </a>
-                        <a href="https://www.sumida-aquarium.com/release/year/2026/" class="footer-link-button short">
+                        <a href="https://www.sumida-aquarium.com/release/year/2026/" class="footer-link-button">
                             <span>プレスリリース</span>
                             <span class="footer-link-arrow">›</span>
                         </a>
                     </div>
                     <div class="footer-sitemap-group">
-                        <a href="https://www.orix-aqua.co.jp/" class="footer-link-button short external-link">
+                        <a href="https://www.sumida-aquarium.com/guide/" class="footer-link-button">
+                            <span>おすすめツアーガイド</span>
+                            <span class="footer-link-arrow">›</span>
+                        </a>
+                        <ul class="footer-sitemap-sublist two-column">
+                            <li><a href="https://www.sumida-aquarium.com/guide/kids/">子どもと一緒に楽しむ</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/couples/">大切な人とのデートに</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/solo/">ひとりでゆったり楽しむ</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/night/">きらめく夜のすみだ</a></li>
+                            <li><a href="https://www.sumida-aquarium.com/guide/tourist/">情緒をあじわう旅</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-sitemap-group">
+                        <a href="https://www.sumida-aquarium.com/cafe-shop/" class="footer-link-button">
+                            <span>カフェ・ショップガイド</span>
+                            <span class="footer-link-arrow">›</span>
+                        </a>
+                        <a href="https://www.sumida-aquarium.com/faq/" class="footer-link-button">
+                            <span>よくあるご質問</span>
+                            <span class="footer-link-arrow">›</span>
+                        </a>
+                    </div>
+                    <div class="footer-sitemap-group">
+                        <a href="https://www.orix-aqua.co.jp/" class="footer-link-button external-link">
                             <span>企業情報</span>
                             <span class="footer-external-icon" aria-hidden="true">▧</span>
                         </a>
-
-                        <a href="https://www.orix-aqua.co.jp/recruit/" class="footer-link-button short external-link">
+                        <a href="https://www.orix-aqua.co.jp/recruit/" class="footer-link-button external-link">
                             <span>採用情報</span>
                             <span class="footer-external-icon" aria-hidden="true">▧</span>
                         </a>
                     </div>
-
-                </div>
-
-            </nav>
+                </nav>
+            </div>
+            <div class="footer-divider"></div>
+            <ul class="footer-legal-list">
+                <li>動物取扱業に関する表示</li>
+                <li>アニマルウェルフェアに関する基本方針</li>
+                <li>利用規約</li>
+                <li>サイトポリシー</li>
+                <li>プライバシー・ポリシー</li>
+                <li>特定商取引法に基づく表記</li>
+                <li>運営会社</li>
+                <li>カスタマーハラスメントへの対応方針</li>
+            </ul>
         </div>
-        <p class="copyright">Copyright © SUMIDA AQUARIUM All Rights Reserved</p>
+        <p class="copyright font-en">Copyright © SUMIDA AQUARIUM All Rights Reserved</p>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
